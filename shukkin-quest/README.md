@@ -33,7 +33,7 @@ TikTok：名前「出勤クエスト｜社会人RPG」、ユーザー名 @shukki
    - media：`https://raw.githubusercontent.com/yoshikei24/ugoku-history-videos/main/shukkin-quest/videos/epNN.mp4`
    - text：`posts.json` の caption（改行なし。TikTokのAPIは改行を使えない）
    - providers：tiktok だけ。autoPublish: true
-   - tiktokData：privacyOption PUBLIC_TO_EVERYONE、isAigc true（AIで作った動画として表示）、コメント・デュエット・ステッチは許可
+   - tiktokData：privacyOption PUBLIC_TO_EVERYONE、isAigc true（AIで作った動画として表示）、コメント・デュエット・ステッチは許可。title は空だと「TikTok title is required」で失敗するので caption と同じ文を入れる
    - videoCoverMilliseconds: 1000（タイトル画面を表紙にする）
 6. `posts.json` を `scheduled` と予約日時に更新して push する。
 
