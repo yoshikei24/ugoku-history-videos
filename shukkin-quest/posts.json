@@ -12,9 +12,9 @@
   "ep": 2,
   "enemy": "満員電車",
   "video": "videos/ep02.mp4",
-  "status": "ready",
-  "scheduled_for": null,
-  "note": "",
+  "status": "scheduled",
+  "scheduled_for": "2026-12-14T07:30:00+09:00",
+  "note": "Metricool予約 uuid -7577941516089343445（tiktokData.titleはcaptionと同じ文）",
   "caption": "【出勤クエスト 第2話】満員電車が あらわれた！⚔️ あなたならどのコマンドを選ぶ？ うちの会社のもっと強い敵も募集中👾 わかる人は同僚に送ってね📩 #出勤クエスト #社会人あるある #会社員あるある #RPGあるある #ドット絵 #ドット絵アニメ #満員電車"
  },
  {
