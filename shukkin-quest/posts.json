@@ -30,9 +30,9 @@
   "ep": 4,
   "enemy": "金曜17時の会議",
   "video": "videos/ep04.mp4",
-  "status": "ready",
-  "scheduled_for": null,
-  "note": "",
+  "status": "scheduled",
+  "scheduled_for": "2026-12-18T07:30:00+09:00",
+  "note": "Metricool予約 uuid 5904340819665503504（tiktokData.titleはcaptionと同じ文）",
   "caption": "【出勤クエスト 第4話】金曜17時の会議が あらわれた！⚔️ あなたならどのコマンドを選ぶ？ うちの会社のもっと強い敵も募集中👾 わかる人は同僚に送ってね📩 #出勤クエスト #社会人あるある #会社員あるある #RPGあるある #ドット絵 #ドット絵アニメ #会議あるある"
  }
 ]
