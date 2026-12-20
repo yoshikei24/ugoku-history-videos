@@ -266,6 +266,9 @@ def make_sound(ep, path):
         tone(1.9, 700, 0.12, 0.15, 0.5, slide=1500); tone(2.05, 900, 0.15, 0.15, 0.5, slide=2500)
     elif si == 'chime':
         for k, f in enumerate([N['E5'], N['C5'], N['D5'], N['G5'] / 2 * 1.5]): tone(0.9 + k * 0.35, f, 0.33, 0.12, 0.5)
+    elif si == 'coin':
+        for k, f in enumerate([2600, 3100, 2200]): tone(1.0 + k * 0.18, f, 0.06, 0.1, 0.25); tone(1.03 + k * 0.18, f * 1.5, 0.08, 0.06, 0.25)
+        tone(1.8, 500, 0.5, 0.08, 0.5, slide=-300)
     elif si == 'phone':
         for k in range(4): tone(0.8 + k * 0.4, 1300, 0.25, 0.1, 0.5); tone(0.8 + k * 0.4, 1600, 0.25, 0.06, 0.25)
     tone(2.5, 200, 0.5, 0.15, 0.5, slide=2000); noise(2.5, 0.5, 0.1, 3)
