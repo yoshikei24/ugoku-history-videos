@@ -75,9 +75,9 @@
   "ep": 9,
   "enemy": "飲み会の二次会",
   "video": "videos/ep09.mp4",
-  "status": "ready",
-  "scheduled_for": null,
-  "note": "",
+  "status": "scheduled",
+  "scheduled_for": "2026-12-30T07:30:00+09:00",
+  "note": "Metricool予約 uuid -2624515172025611160（tiktokData.titleはcaptionと同じ文）",
   "caption": "【出勤クエスト 第9話】飲み会の二次会が あらわれた！⚔️ あなたならどのコマンドを選ぶ？ うちの会社のもっと強い敵も募集中👾 わかる人は同僚に送ってね📩 #出勤クエスト #社会人あるある #会社員あるある #RPGあるある #ドット絵 #ドット絵アニメ #飲み会あるある"
  }
 ]
