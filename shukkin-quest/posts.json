@@ -84,9 +84,9 @@
   "ep": 10,
   "enemy": "ボス：年末の締め切り",
   "video": "videos/ep10.mp4",
-  "status": "ready",
-  "scheduled_for": null,
-  "note": "",
+  "status": "scheduled",
+  "scheduled_for": "2027-01-01T07:30:00+09:00",
+  "note": "Metricool予約 uuid -7083920977733729986（tiktokData.titleはcaptionと同じ文）",
   "caption": "【出勤クエスト 第10話】ボス：年末の締め切りが あらわれた！⚔️ あなたならどのコマンドを選ぶ？ うちの会社のもっと強い敵も募集中👾 わかる人は同僚に送ってね📩 #出勤クエスト #社会人あるある #会社員あるある #RPGあるある #ドット絵 #ドット絵アニメ #年末あるある"
  }
 ]
